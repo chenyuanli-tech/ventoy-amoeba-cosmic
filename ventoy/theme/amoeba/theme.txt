@@ -1,0 +1,49 @@
+# AMOEBA COSMIC — Ventoy GRUB2 theme
+# Minimal, resolution-friendly theme. No external image assets required.
+
+desktop-color: "#050817"
+title-text: "AMOEBA COSMIC  |  MULTIBOOT SYSTEM"
+title-color: "#EAFBFF"
+message-color: "#B9E9F5"
+message-bg-color: "#101A33"
+terminal-font: "Terminus Regular 14"
+terminal-box: "terminal_box_*.png"
+
++ boot_menu {
+    left = 5%
+    top = 18%
+    width = 58%
+    height = 68%
+    item_height = 34
+    item_spacing = 5
+    item_padding = 8
+    item_color = "#C8D9F0"
+    selected_item_color = "#FFFFFF"
+    selected_item_pixmap_style = "select_*.png"
+    icon_width = 28
+    icon_height = 28
+    item_icon_space = 10
+    scrollbar = true
+    scrollbar_width = 8
+    scrollbar_thumb = "#00D9FF"
+}
+
++ label {
+    text = "AMOEBA  /  POWER YOUR BOOT"
+    color = "#00D9FF"
+    left = 5%
+    top = 89%
+    width = 60%
+    height = 24
+    font = "DejaVu Sans Bold 16"
+}
+
++ label {
+    text = "BOOT  •  INSTALL  •  REPAIR"
+    color = "#B99BFF"
+    left = 5%
+    top = 93%
+    width = 60%
+    height = 20
+    font = "DejaVu Sans 12"
+}
