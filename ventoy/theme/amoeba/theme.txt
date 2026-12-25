@@ -7,7 +7,6 @@ title-color: "#EAFBFF"
 message-color: "#B9E9F5"
 message-bg-color: "#101A33"
 terminal-font: "Terminus Regular 14"
-terminal-box: "terminal_box_*.png"
 
 + boot_menu {
     left = 5%
@@ -19,7 +18,6 @@ terminal-box: "terminal_box_*.png"
     item_padding = 8
     item_color = "#C8D9F0"
     selected_item_color = "#FFFFFF"
-    selected_item_pixmap_style = "select_*.png"
     icon_width = 28
     icon_height = 28
     item_icon_space = 10
