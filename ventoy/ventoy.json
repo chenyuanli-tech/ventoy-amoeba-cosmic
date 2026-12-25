@@ -1,0 +1,55 @@
+{
+  "control": [
+    {
+      "VTOY_DEFAULT_MENU_MODE": "0"
+    },
+    {
+      "VTOY_TREE_VIEW_MENU": "1"
+    },
+    {
+      "VTOY_FILT_DOT_UNDERSCORE_FILE": "1"
+    }
+  ],
+  "theme": {
+    "file": "/ventoy/theme/amoeba/theme.txt",
+    "gfxmode": "1024x768",
+    "display_mode": "GUI",
+    "ventoy_left": "5%",
+    "ventoy_top": "95%",
+    "ventoy_color": "#00D9FF"
+  },
+  "menu_alias": [
+    {
+      "image": "/ISO/Windows/Windows_7.iso",
+      "alias": "WINDOWS 7"
+    },
+    {
+      "image": "/ISO/Windows/Windows_10.iso",
+      "alias": "WINDOWS 10"
+    },
+    {
+      "image": "/ISO/Windows/Windows_11.iso",
+      "alias": "WINDOWS 11"
+    },
+    {
+      "image": "/ISO/Linux/Ubuntu.iso",
+      "alias": "UBUNTU LINUX"
+    },
+    {
+      "image": "/ISO/Linux/Debian.iso",
+      "alias": "DEBIAN LINUX"
+    },
+    {
+      "image": "/ISO/Recovery/Hiren_BootCD_PE.iso",
+      "alias": "HIREN'S BOOTCD PE"
+    },
+    {
+      "image": "/ISO/Recovery/GParted.iso",
+      "alias": "GPARTED LIVE"
+    },
+    {
+      "image": "/ISO/Utilities/MemTest86.iso",
+      "alias": "MEMTEST86"
+    }
+  ]
+}
