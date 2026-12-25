@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050817"/><stop offset=".55" stop-color="#10153a"/><stop offset="1" stop-color="#241044"/></linearGradient>
+  <radialGradient id="neb"><stop stop-color="#00d9ff" stop-opacity=".5"/><stop offset="1" stop-color="#00d9ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line" x2="1"><stop stop-color="#00d9ff"/><stop offset="1" stop-color="#b99bff"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<circle cx="1280" cy="260" r="390" fill="url(#neb)"/>
+<circle cx="1280" cy="260" r="170" fill="none" stroke="#8a6dff" stroke-opacity=".6" stroke-width="3"/>
+<circle cx="1280" cy="260" r="205" fill="none" stroke="#00d9ff" stroke-opacity=".4" stroke-width="2"/>
+<g fill="#dffaff" opacity=".8"><circle cx="110" cy="140" r="2"/><circle cx="350" cy="290" r="2"/><circle cx="690" cy="110" r="3"/><circle cx="930" cy="370" r="2"/><circle cx="1450" cy="650" r="2"/><circle cx="1200" cy="760" r="3"/><circle cx="500" cy="700" r="2"/></g>
+<text x="100" y="115" fill="#eafcff" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="5">AMOEBA COSMIC</text>
+<text x="102" y="158" fill="#00d9ff" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">MULTIBOOT SYSTEM</text>
+<rect x="95" y="220" width="850" height="535" rx="18" fill="#080e22" fill-opacity=".86" stroke="url(#line)" stroke-width="2"/>
+<text x="145" y="285" fill="#00d9ff" font-family="Arial,sans-serif" font-size="19" letter-spacing="3">SELECT BOOT IMAGE</text>
+<g font-family="Arial,sans-serif" font-size="27">
+<rect x="125" y="320" width="790" height="60" rx="8" fill="#06334a" stroke="#00d9ff" stroke-width="2"/>
+<text x="165" y="359" fill="#fff">▸  Windows 7</text>
+<text x="165" y="432" fill="#c8d9f0">Windows 10</text>
+<text x="165" y="505" fill="#c8d9f0">Windows 11</text>
+<text x="165" y="578" fill="#c8d9f0">Ubuntu Linux</text>
+<text x="165" y="651" fill="#c8d9f0">Hiren's BootCD PE</text>
+</g>
+<text x="102" y="825" fill="#00d9ff" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">BOOT  •  INSTALL  •  REPAIR</text>
+<text x="1490" y="850" text-anchor="end" fill="#b99bff" font-family="Arial,sans-serif" font-size="16">AMOEBA / 01</text>
+</svg>
