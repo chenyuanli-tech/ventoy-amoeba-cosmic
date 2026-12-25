@@ -29,6 +29,10 @@ ventoy-amoeba-cosmic/
 └── README.md
 ```
 
+## Theme preview
+
+See [`docs/amoeba-cosmic-preview.svg`](docs/amoeba-cosmic-preview.svg) for the visual concept. The current boot theme uses a solid dark background and cyan/violet styling; the SVG is a preview image, not a GRUB wallpaper asset.
+
 ## Install
 
 1. Install Ventoy on the USB drive using `Ventoy2Disk.exe`. Back up the USB first; installation formats the selected drive.
